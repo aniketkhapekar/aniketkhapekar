@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="Aniket Khapekar – WordPress Developer" width="100%">
+<img src="banner_1.svg" alt="Aniket Khapekar – WordPress Developer" width="100%">
 
 <h3>WordPress &nbsp;|&nbsp; Elementor &nbsp;|&nbsp; WooCommerce &nbsp;|&nbsp; PHP</h3>
 
